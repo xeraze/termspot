@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Fork of fdeox/termspot - a CRT phosphor terminal theme for Spotify via Spicetify, with a Spotify 1.3 compatibility fix.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
